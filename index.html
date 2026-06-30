@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundial 2026</title>
+</head>
+<body style="background-color: aliceblue;">
+    <div style="background: linear-gradient(to top, rgb(46, 101, 219), rgb(26, 72, 172) ); padding: 20px 0px 20px 0px;">
+    <h1 style="font-family: Arial; text-align: center; color: aliceblue; font-size: 60px;">Copa Mundial de Fútbol 2026</h1>
+    <h2 style="font-family: Arial; text-align: center; font-style: italic; color: aliceblue;">Grupos, sedes, predicciones y más</h2>
+    </div>
+
+    <div id="inicio"></div>
+     <!-- Menú de Navegación Interno -->
+    <nav class="menu-navegacion">
+        <a href="#grupos">Grupos</a>
+        <a href="#anfitriones">Países Anfitriones</a>
+        <a href="#prediccion">Predicción</a>
+    </nav>
+
+    <div style="margin: 50px 0px 50px 0px; display: flex; justify-content: center;">
+    <img src="https://dfbsports.com.ar/wp-content/uploads/2025/08/dplnews_fifa-26_mc28923.webp" 
+         alt="Portada Mundial 2026" 
+         height="300" 
+         width="500" 
+         style="filter: drop-shadow(0px 10px 20px rgba(46, 101, 219, 0.65)); border-radius: 8px;">
+    </div>
+
+    
+    <h2 id="grupos" style="font-family: Arial; color: aliceblue; background-color: rgb(46, 101, 219); padding: 10px 0px 10px 20px; text-align: center;">GRUPOS</h2>
+
+  <style>
+    /* Estilos generales y tipografía */
+    .grid-mundial, 
+    .grid-mundial table, 
+    .grid-mundial h3 {
+        font-family: Arial, sans-serif;
+        font-weight: bold; /* Todo en negrita estándar */
+        color: #FFFFFF; /* Color de fuente blanco */
+        text-align: center; /* Todos los textos centrados */
+    }
+
+    /* Contenedor principal que crea la grilla */
+    .grid-mundial {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+        gap: 20px; /* Espacio entre tablas */
+        padding: 10px;
+    }
+
+    /* Caja individual para cada grupo */
+    .grupo-item {
+        background-color: rgb(91, 130, 212); /* Nuevo fondo azul solicitado */
+        padding: 20px;
+        border-radius: 8px;
+        border: 2px solid #FFFFFF; /* Borde exterior blanco */
+    }
+
+    /* Configuración de las tablas */
+    .grupo-item table {
+        width: 100%;
+        border-collapse: collapse;
+        border: 2px solid #FFFFFF; /* Bordes internos blancos */
+    }
+
+    /* Bordes y alineación de las celdas de las tablas */
+    .grupo-item th, 
+    .grupo-item td {
+        border: 1px solid #FFFFFF; /* Bordes de filas y columnas blancos */
+        padding: 8px;
+        text-align: center; /* Centrado estricto de textos internos */
+    }
+
+    /* Encabezados de las tablas con más peso visual */
+    .grupo-item th {
+        font-weight: 900; /* Más negrita para los encabezados */
+        background-color: rgba(255, 255, 255, 0.1); /* Sutil contraste de fondo */
+    }
+    
+    /* Títulos principales de los grupos con más peso visual */
+    .grupo-item h3 {
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-size: 1.4em;
+        font-weight: 900; /* Títulos con el máximo de negrita */
+    }
+
+     /* NUEVOS ESTILOS: Menú de navegación */
+        .menu-navegacion {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: rgb(26, 72, 172);
+            padding: 15px;
+            margin-bottom: 30px;
+        }
+
+        .menu-navegacion a {
+            font-family: Arial, sans-serif;
+            color: aliceblue;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .menu-navegacion a:hover {
+            background-color: rgb(91, 130, 212);
+        }
+
+        /* NUEVOS ESTILOS: Botón Volver Arriba */
+        .contenedor-arriba {
+            display: flex;
+            justify-content: center;
+            margin: 25px 0;
+        }
+
+        .btn-arriba {
+            font-family: Arial, sans-serif;
+            color: aliceblue;
+            background-color: rgb(46, 101, 219);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            border: none;
+            box-shadow: 0px 4px 10px rgba(46, 101, 219, 0.3);
+            transition: background 0.3s;
+        }
+
+        .btn-arriba:hover {
+            background-color: rgb(26, 72, 172);
+        }
+
+        .pie-pagina {
+    background-color: rgb(26, 72, 172); /* Azul oscuro a tono con el menú */
+    padding: 20px;
+    margin-top: 40px;
+    text-align: center; /* Centrado estricto */
+}
+
+.pie-pagina p {
+    font-family: Arial, sans-serif;
+    color: #FFFFFF; /* Texto blanco */
+    font-size: 15px;
+    font-weight: bold; /* Todo en negrita estándar */
+    margin: 0;
+}
+
+.pie-pagina strong {
+    font-weight: 900; /* Mayor peso visual para los nombres */
+}
+</style>
+
+<div class="grid-mundial">
+
+    <!-- FILA 1 -->
+    <div class="grupo-item">
+        <h3>Grupo A</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>MÉXICO</td><td>CONCACAF</td></tr>
+            <tr><td>SUDÁFRICA</td><td>CAF</td></tr>
+            <tr><td>COREA</td><td>AFC</td></tr>
+            <tr><td>CHEQUIA</td><td>UEFA</td></tr>
+        </table>
+    </div>
+
+    <div class="grupo-item">
+        <h3>Grupo B</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>CANADÁ</td><td>CONCACAF</td></tr>
+            <tr><td>BOSNIA</td><td>UEFA</td></tr>
+            <tr><td>QATAR</td><td>CAF</td></tr>
+            <tr><td>SUIZA</td><td>UEFA</td></tr>
+        </table>
+    </div>
+
+    <div class="grupo-item">
+        <h3>Grupo C</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>BRASIL</td><td>CONMEBOL</td></tr>
+            <tr><td>MARRUECOS</td><td>CAF</td></tr>
+            <tr><td>HAITÍ</td><td>CONCACAF</td></tr>
+            <tr><td>ESCOCIA</td><td>UEFA</td></tr>
+        </table>
+    </div>
+
+    <!-- FILA 2 -->
+    <div class="grupo-item">
+        <h3>Grupo D</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>EE.UU</td><td>CONCACAF</td></tr>
+            <tr><td>PARAGUAY</td><td>CONMEBOL</td></tr>
+            <tr><td>AUSTRALIA</td><td>OFC</td></tr>
+            <tr><td>TURQUÍA</td><td>UEFA</td></tr>
+        </table>
+    </div>
+
+    <div class="grupo-item">
+        <h3>Grupo E</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>ALEMANIA</td><td>UEFA</td></tr>
+            <tr><td>CURAZAO</td><td>CONCACAF</td></tr>
+            <tr><td>C. DE MARFIL</td><td>CAF</td></tr>
+            <tr><td>ECUADOR</td><td>CONMEBOL</td></tr>
+        </table>
+    </div>
+
+    <div class="grupo-item">
+        <h3>Grupo F</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>PAÍSES BAJOS</td><td>UEFA</td></tr>
+            <tr><td>JAPÓN</td><td>AFC</td></tr>
+            <tr><td>SUECIA</td><td>UEFA</td></tr>
+            <tr><td>TÚNEZ</td><td>CAF</td></tr>
+        </table>
+    </div>
+
+    <!-- FILA 3 -->
+    <div class="grupo-item">
+        <h3>Grupo G</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>BÉLGICA</td><td>UEFA</td></tr>
+            <tr><td>EGIPTO</td><td>CAF</td></tr>
+            <tr><td>IRÁN</td><td>CAF</td></tr>
+            <tr><td>N. ZELANDA</td><td>OFC</td></tr>
+        </table>
+    </div>
+
+    <div class="grupo-item">
+        <h3>Grupo H</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>ESPAÑA</td><td>UEFA</td></tr>
+            <tr><td>CABO VERDE</td><td>CAF</td></tr>
+            <tr><td>ARABIA SAUDITA</td><td>CAF</td></tr>
+            <tr><td>URUGUAY</td><td>CONMEBOL</td></tr>
+        </table>
+    </div>
+
+    <div class="grupo-item">
+        <h3>Grupo I</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>FRANCIA</td><td>UEFA</td></tr>
+            <tr><td>SENEGAL</td><td>CAF</td></tr>
+            <tr><td>IRAK</td><td>CAF</td></tr>
+            <tr><td>NORUEGA</td><td>UEFA</td></tr>
+        </table>
+    </div>
+
+    <!-- FILA 4 -->
+    <div class="grupo-item">
+        <h3>Grupo J</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>ARGENTINA</td><td>CONMEBOL</td></tr>
+            <tr><td>ARGELIA</td><td>CAF</td></tr>
+            <tr><td>AUSTRIA</td><td>UEFA</td></tr>
+            <tr><td>JORDANIA</td><td>CAF</td></tr>
+        </table>
+    </div>
+
+    <div class="grupo-item">
+        <h3>Grupo K</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>PORTUGAL</td><td>UEFA</td></tr>
+            <tr><td>RD CONGO</td><td>CAF</td></tr>
+            <tr><td>UZBEKISTÁN</td><td>CAF</td></tr>
+            <tr><td>COLOMBIA</td><td>CONMEBOL</td></tr>
+        </table>
+    </div>
+
+    <div class="grupo-item">
+        <h3>Grupo L</h3>
+        <table>
+            <tr><th>PAÍSES</th><th>CONFEDERACIONES</th></tr>
+            <tr><td>INGLATERRA</td><td>UEFA</td></tr>
+            <tr><td>CROACIA</td><td>UEFA</td></tr>
+            <tr><td>GHANA</td><td>CAF</td></tr>
+            <tr><td>PANAMÁ</td><td>CONCACAF</td></tr>
+        </table>
+    </div>
+
+</div>
+
+    <!-- BOTÓN VOLVER ARRRIBA -->
+<div style="text-align: center; margin: 30px 0px 30px 0px; font-family: Arial, sans-serif;">
+    <a href="#" style="background-color: rgb(91, 130, 212); color: aliceblue; padding: 10px 20px; text-decoration: none; font-weight: bold; border-radius: 6px; border: 2px solid #FFFFFF; box-shadow: 0px 4px 10px rgba(46, 101, 219, 0.2); display: inline-block; transition: 0.3s;">
+        ↑ Volver arriba
+    </a>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+    <h2 id="anfitriones" style="font-family: Arial; color: aliceblue; background-color: rgb(46, 101, 219); padding: 10px 0px 10px 20px; text-align: center;">PAÍSES ANFITRIONES</h2>
+
+    <div align="center">
+        <table style="font-family: Arial; color: rgb(46, 101, 219);">
+        <tr style="font-size: 20px;">
+            <th>CANADÁ</th>
+            <th>ESTADOS UNIDOS</th>
+            <th>MÉXICO</th>
+        </tr>
+
+        <tr>
+            <th><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d184551.9097717569!2d-79.54286947854635!3d43.718370958360914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d4cb90d7c63ba5%3A0x323555502ab4c477!2sToronto%2C%20Ontario%2C%20Canad%C3%A1!5e0!3m2!1ses!2sar!4v1782217346608!5m2!1ses!2sar" width="200" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></th>
+
+            <th><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d429184.5590161082!2d-97.06176232782845!3d32.81864925523421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864c19f77b45974b%3A0xb9ec9ba4f647678f!2sDallas%2C%20Texas%2C%20EE.%20UU.!5e0!3m2!1ses!2sar!4v1782217275728!5m2!1ses!2sar" width="200" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></th>
+
+            <th><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d481727.1314256317!2d-99.47328817315544!3d19.391084425373116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce0026db097507%3A0x54061076265ee841!2zQ2l1ZGFkIGRlIE3DqXhpY28sIENETVgsIE3DqXhpY28!5e0!3m2!1ses!2sar!4v1782217392904!5m2!1ses!2sar" width="200" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></th>
+        </tr>
+    </table>
+
+    <!-- BOTÓN VOLVER ARRRIBA -->
+<div style="text-align: center; margin: 30px 0px 30px 0px; font-family: Arial, sans-serif;">
+    <a href="#" style="background-color: rgb(91, 130, 212); color: aliceblue; padding: 10px 20px; text-decoration: none; font-weight: bold; border-radius: 6px; border: 2px solid #FFFFFF; box-shadow: 0px 4px 10px rgba(46, 101, 219, 0.2); display: inline-block; transition: 0.3s;">
+        ↑ Volver arriba
+    </a>
+</div>
+
+    </div>
+    
+    <h2 id="prediccion" style="font-family: Arial; color: aliceblue; background-color: rgb(46, 101, 219); padding: 10px 0px 10px 20px; text-align: center;">NUESTRA PREDICCIÓN</h2>
+    
+    <div style="background-color: rgb(91, 130, 212); padding: 5px 0px 30px 0px; margin-left: 300px; margin-right: 300px;" align="center">
+        <p style="font-family: Arial; color: aliceblue; font-size: 30px; text-align: center; font-weight: bold;">La selección campeona será ARGENTINA</p>
+        <img src="https://c.files.bbci.co.uk/179FC/production/_128046769_mediaitem128046768.jpg" alt="La selección argentina festejando el mundial de Qatar 2022" width="350" height="200">
+    </div>
+    <br>
+    <div style="background-color: rgb(91, 130, 212); padding: 5px 0px 30px 0px; margin-left: 300px; margin-right: 300px;" align="center">
+        <p style="font-family: Arial; color: aliceblue; font-size: 30px; text-align: center; font-weight: bold;">La final será entre ARGENTINA VS ESPAÑA</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzQSdGgJ_0Qi79ix7Sp6PsqQa0CzVqO4ADQw&s" width="350" height="200">
+    </div>
+    <br>
+    <div style="background-color: rgb(91, 130, 212); padding: 5px 0px 30px 0px; margin-left: 300px; margin-right: 300px;" align="center">
+        <p style="font-family: Arial; color: aliceblue; font-size: 30px; text-align: center; font-weight: bold;">El mejor jugador de la final será MESSI</p>
+        <img src="https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F1218%2Fr1108267_1296x729_16%2D9.jpg" width="350" height="200">
+    </div>
+    <br>
+
+    <!-- BOTÓN VOLVER ARRRIBA -->
+<div style="text-align: center; margin: 30px 0px 30px 0px; font-family: Arial, sans-serif;">
+    <a href="#" style="background-color: rgb(91, 130, 212); color: aliceblue; padding: 10px 20px; text-decoration: none; font-weight: bold; border-radius: 6px; border: 2px solid #FFFFFF; box-shadow: 0px 4px 10px rgba(46, 101, 219, 0.2); display: inline-block; transition: 0.3s;">
+        ↑ Volver arriba
+    </a>
+</div>
+
+<footer class="pie-pagina">
+    <p>Sitio web creado por: <strong>Camila Peralta Frías</strong> y <strong>Verónica Hoercsoek</strong></p>
+</footer>
+
+</body>
+</html>
